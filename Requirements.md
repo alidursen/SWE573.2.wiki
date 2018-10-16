@@ -1,18 +1,35 @@
-## Requirements
-1. The system shall display _Twitter discussions_ in a tree structure.
+# Requirements
+### 1. User Interactions
+1. The system shall ask of the user by a specific Tweet by its id or URL, henceforth called the Initializer.
+1. If the system determines given Initializer belonging in a Thread, it shall ask the user for confirmation.
+1. When displaying a level of replies, system shall wait for user input to show new levels. (See 2.4)
+1. When displaying a selection of replies to a Tweet, showing more shall require user input. (See 2.3.1)
+### 2. Tweet Visualization
+1. The system shall, given an Initializer, display _Twitter discussions_ in a tree structure.
     1. Every node shall correspond to a Tweet.
     1. Children of a given node shall correspond to replies to that node.
-    1. Root Tweet shall be provided by users by Tweet id or URL.
-1. By default, reply levels should be displayed one level at a time, ie. no immediate loading of every reply.
-    1. Loading of replies shall require user input.
-    1. Population of a particular level shall be bounded.
-1. The system shall display _Twitter threads_ in an in-depth fashion.
-    1. User shall input whether a given id is of a thread.
-    1. All thread Tweets shall be displayed at once.
-    1. Displaying replies by others shall require user input.
+1. Discussions initialized by a _popular tweet_ shall order replies by interaction count.
+    1. Remaining Discussions shall order replies by composition time.
+1. The system shall display at most 10 replies to a Tweet at a time.
+    1. Loading remaining replies shall require user input.
+1. Loading replies to a Tweet shall require user input.
+1. For a Thread, its _chain_ shall be completely loaded and displayed without further action.
+    1. Thread replies that don't belong in chain shall be displayed upon user input.
+    1. Non-chain replies shall be displayed starting with Initial author's replies first.
+    1. Non-chain, different-author replies shall be ordered by composition time.
+### 3. Data Storage
+1. The system shall not ask nor store any info of the user.
+1. The system shall permanently store only Initializer data: [id, content, times viewed, Reply-Retweet-Like count as of last viewing]
+1. The system shall store a Thread's information for one hour after its last request.
 
-### Glossary
+## Glossary
+1. Twitter: A web service that allows users to send messages of at most 280 characters. Messages can be replied, relayed or liked by other users. These messages are called _Tweets_ .
 1. Twitter discussion: A set of Tweets that contain one _Initializer_ and replies to other tweets in the set.
-1. Initializer: A single tweet. May be a reply to other tweets, but they are not part of the discussion.
+1. Initializer: A single tweet whose id/URL must be supplied by the user.
+1. Popular Tweet: A Tweet with more than 10 replies.
 1. Twitter thread: A Twitter discussion containing a _chain_ initialized by the Initializer.
-1. Chain: A linearly ordered set of tweets, all authored by the same account, such that each one except the last is a reply to next one. Last one shall be called Initializer.
+1. Chain: A set of multiple Tweets with one Initializer that satisfy the following conditions:
+    * All Tweets are authored by the same user account.
+    * Each Tweet is either the Initializer or replies to other tweets in the set.
+    * Each Tweet has at most one reply in the set.
+    * The Tweet that does not have a reply in the set must not have a reply by the original author that does not live in the set.
