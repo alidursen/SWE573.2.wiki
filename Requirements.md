@@ -2,14 +2,15 @@
 ### 1. User Interactions
 1. The system shall ask of the user by a specific Tweet by its id or URL, henceforth called the Initializer.
 1. If the system determines given Initializer belonging in a Thread, it shall ask the user for confirmation.
-1. When displaying a level of replies, system shall wait for user input to show new levels. (See 2.4)
-1. When displaying a selection of replies to a Tweet, showing more shall require user input. (See 2.3.1)
+1. The system shall wait for user input to display further replies. (See 2.3.1)
+1. When displaying a level of replies, system shall wait for user input to show further replies at a lower level. (See 2.4)
 ### 2. Tweet Visualization
 1. The system shall, given an Initializer, display _Twitter discussions_ in a tree structure.
     1. Every node shall correspond to a Tweet.
     1. Children of a given node shall correspond to replies to that node.
-1. Discussions initialized by a _popular tweet_ shall order replies by interaction count.
-    1. Remaining Discussions shall order replies by composition time.
+1. Discussions initialized by a _popular tweet_ shall order replies by _Interaction count_.
+    1. System shall allow the user to change Retweet and Like weight in Interaction count.
+    1. Other Discussions shall order replies by composition time.
 1. The system shall display at most 10 replies to a Tweet at a time.
     1. Loading remaining replies shall require user input.
 1. Loading replies to a Tweet shall require user input.
@@ -33,3 +34,5 @@
     * Each Tweet is either the Initializer or replies to other tweets in the set.
     * Each Tweet has at most one reply in the set.
     * The Tweet that does not have a reply in the set must not have a reply by the original author that does not live in the set.
+1. Reply Level: Tweets that are same reply-distance away from the Initializer are said to be in the same Reply Level.
+1. Interaction count: A linear combination of Reply, Retweet, Like counts. By default, coefficient matrix is [1, 0.6, 0.4]
