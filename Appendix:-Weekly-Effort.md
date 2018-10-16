@@ -2,6 +2,6 @@ All weeks identified by their Monday's date. Listing is done in reverse-chronolo
 
 | Week Starting With | Work | Expected Time Spent | Actual Time Spent |
 | ------------------ | ---- | ------------------- | ----------------- |
-| 2018-10-15 | Requirements | 2 hours | 1 hour |
+| 2018-10-15 | Requirements | 2 hours | 2 hours |
 | 2018-10-15 | Design | 4 hours | ~ |
 | 2018-10-15 | Planning | 2 hours | ~ |
