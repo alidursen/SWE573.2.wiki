@@ -23,7 +23,7 @@
 1. The system shall store a Thread's information for one hour after its last request.
 
 ## Glossary
-1. Twitter: A web service that allows users to send messages of at most 280 characters. Messages can be replied, relayed or liked by other users. These messages are called _Tweets_ .
+1. Twitter: A web service that allows users to send messages of at most 280 characters. Messages can be replied, relayed or liked by other users. These messages are called _Tweets_.
 1. Twitter discussion: A set of Tweets that contain one _Initializer_ and replies to other tweets in the set.
 1. Initializer: A single tweet whose id/URL must be supplied by the user.
 1. Popular Tweet: A Tweet with more than 10 replies.
