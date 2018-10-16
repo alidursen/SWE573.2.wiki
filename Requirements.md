@@ -29,7 +29,7 @@
     * Each Tweet is either the Initializer or replies to other tweets in the set.
     * Each Tweet has at most one reply in the set.
     * The Tweet that does not have a reply in the set must not have a reply by the original author that does not live in the set.
-1. Initializer: A single tweet whose id/URL must be supplied by the user.
+1. Initializer: A single tweet whose id or URL must be supplied by the user.
 1. Interaction count: A linear combination of Reply, Retweet, Like counts. By default, coefficient matrix is [1, 0.6, 0.4]
 1. Popular Tweet: A Tweet with more than 10 replies.
 1. Reply Level: Tweets that are same reply-distance away from the Initializer are said to be in the same Reply Level.
