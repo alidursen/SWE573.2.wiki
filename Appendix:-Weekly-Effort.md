@@ -5,3 +5,4 @@ All weeks identified by their Monday's date. Listing is done in reverse-chronolo
 | 2018-10-15 | Requirements | 2 hours | 3 hours |
 | 2018-10-15 | Design | 4 hours | 4 hours |
 | 2018-10-15 | Planning | 2 hours | ~ |
+| 2018-10-15 | Research/Documentation | ~ | 2 hours |
