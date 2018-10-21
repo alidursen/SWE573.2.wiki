@@ -41,7 +41,7 @@ Since it has collaborative projects in mind, it offers team communication and pr
 You can see an illustration of this in `Issues` (for communication of work items), `Pull Requests` (for external additions), `Projects`(for work item organization) and `Wiki`(for documentation) tabs at the top of the page.
 Since this page itself is on Wiki of a Git repo(sitory) hosted on GitHub, no further explanation will be offered.
 
-### GitHub Pages
+### GitHub Pages
 
 One final tool GitHup provides is GitHub Pages. Every member is entitled to a domain `USERNAME.github.io`. This project will be hosted thusly as well. A couple of points of interest for newcomers to web hosting:
 * If your folder has the file `index.html`, then `HOST_NAME/FOLDER_NAME/` will in fact display `HOST_NAME/FOLDER_NAME/index.html` though address bar will not reflect that.
