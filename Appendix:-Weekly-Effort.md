@@ -7,7 +7,7 @@ All weeks identified by their Monday's date. Listing is done in reverse-chronolo
 | 2018-10-22 | RSD (TW API) | 3 hours | ~ |
 | 2018-10-22 | Sequence Diagrams | 2 hours | ~ |
 | 2018-10-22 | Class Diagrams | 3 hours | ~ |
-| 2018-10-22 | RSD (TW agreements) | 1 hour | 1 hour |
+| 2018-10-22 | RSD (TW licenses) | 1 hour | 1 hour |
 | 2018-10-22 | Planning (Major) | 1 hour | 1 hour |
 | 2018-10-22 | Planning (Minor) | 1 hour | 1 hour |
 | 2018-10-15 | RSD (TW API) | ~ | 1 hour |
