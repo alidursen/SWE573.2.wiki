@@ -1,6 +1,6 @@
 Welcome to the SWE573.2 wiki!
 
-* (2018-11-16) Seems like [Spring guide](https://spring.io/guides/gs/accessing-twitter/) is depreceated, stay with the guide linked below.
+* (2018-11-16) Seems like [Spring guide](https://spring.io/guides/gs/accessing-twitter/) is depreciated, stay with the guide linked below.
 * (2018-11-15) Currently studying/replicating [Spring Social Twitter Setup](https://www.baeldung.com/spring_social_twitter_setup)
 * (2018-11-11) Turns out we will be using SpringBoot, which provides API tools to use. See [doc](https://docs.spring.io/spring-social-twitter/docs/current/apidocs/org/springframework/social/twitter/api/package-summary.html).
 * (2018-10-23) Twitter API access granted. Time to fill _S2: On Twitter API_ up!
