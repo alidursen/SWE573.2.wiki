@@ -1,5 +1,6 @@
 Welcome to the SWE573.2 wiki!
 
+* (2018-11-22) [On HTML forms elements](https://www.w3schools.com/html/html_forms.asp). Until proper effort is devoted to populate wiki page let this remain here.
 * (2018-11-17) This is getting messy, see [[the appropriate wiki page|2.-On-Developing-and-Twitter-API#software-tools]]
 * (2018-11-16) Seems like [Spring guide](https://spring.io/guides/gs/accessing-twitter/) is depreciated, stay with the guide linked below.
 * (2018-11-15) Currently studying/replicating [Spring Social Twitter Setup](https://www.baeldung.com/spring_social_twitter_setup)
