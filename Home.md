@@ -1,5 +1,6 @@
 Welcome to the SWE573.2 wiki!
 
+* (2018-12-30) Quick note: ["Iterating over object in JavaScript"](https://stackoverflow.com/questions/9329446/for-each-over-an-array-in-javascript) on StackOverflow has 4000 upvotes for question and 6000+ for the best answer 🤣 One would expect such a feature be well documented but alas, turns out it was highly sought after!
 * (2018-12-29) Currently reading [_Using Thymeleaf_](https://www.thymeleaf.org/documentation.html#using-thymeleaf).
 * (2018-11-23) [On HTML popups](https://www.w3schools.com/howto/howto_css_modals.asp).
 * (2018-11-22) [On HTML forms elements](https://www.w3schools.com/html/html_forms.asp). Until proper effort is devoted to populate wiki page let this remain here.
